@@ -1,0 +1,14 @@
+{
+  "balance": 60.0,
+  "ultimas_velas": {
+    "BTCUSDT": 1798416000000,
+    "ETHUSDT": 1798416000000,
+    "SOLUSDT": 1798416000000,
+    "LINKUSDT": 1798416000000,
+    "ZECUSDT": 1798416000000,
+    "AVAXUSDT": 1798416000000,
+    "ATOMUSDT": 1798416000000
+  },
+  "posiciones": {},
+  "historial": []
+}
