@@ -37,7 +37,8 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@github.com"
           git config --local user.name "github-actions[bot]"
-          git add estado_bot.json historial_trades.csv 2>/dev/null || true
+          if [ -f estado_bot.json ]; then git add estado_bot.json; fi
+          if [ -f historial_trades.csv ]; then git add historial_trades.csv; fi
           if ! git diff --staged --quiet; then
             git commit -m "Update estado Shadow B10-SWEEP-4H [skip ci]"
             git push
