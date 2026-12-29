@@ -1,14 +1,23 @@
 {
   "balance": 60.0,
   "ultimas_velas": {
-    "BTCUSDT": 1798444800000,
-    "ETHUSDT": 1798444800000,
-    "SOLUSDT": 1798444800000,
-    "LINKUSDT": 1798444800000,
-    "ZECUSDT": 1798444800000,
-    "AVAXUSDT": 1798444800000,
-    "ATOMUSDT": 1798444800000
+    "BTCUSDT": 1798488000000,
+    "ETHUSDT": 1798488000000,
+    "SOLUSDT": 1798488000000,
+    "LINKUSDT": 1798488000000,
+    "ZECUSDT": 1798488000000,
+    "AVAXUSDT": 1798488000000,
+    "ATOMUSDT": 1798488000000
   },
-  "posiciones": {},
+  "posiciones": {
+    "LINKUSDT": {
+      "dir": "LONG",
+      "ep": 7.581,
+      "sl": 7.3635,
+      "tp": 8.0595,
+      "qty": 1.3,
+      "tin": "2026-12-28 16:00"
+    }
+  },
   "historial": []
 }
