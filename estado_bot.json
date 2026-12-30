@@ -1,23 +1,24 @@
 {
-  "balance": 60.0,
+  "balance": 59.71,
   "ultimas_velas": {
-    "BTCUSDT": 1798545600000,
-    "ETHUSDT": 1798545600000,
-    "SOLUSDT": 1798545600000,
-    "LINKUSDT": 1798545600000,
-    "ZECUSDT": 1798545600000,
-    "AVAXUSDT": 1798545600000,
-    "ATOMUSDT": 1798545600000
+    "BTCUSDT": 1798574400000,
+    "ETHUSDT": 1798574400000,
+    "SOLUSDT": 1798574400000,
+    "LINKUSDT": 1798574400000,
+    "ZECUSDT": 1798574400000,
+    "AVAXUSDT": 1798574400000,
+    "ATOMUSDT": 1798574400000
   },
-  "posiciones": {
-    "LINKUSDT": {
-      "dir": "LONG",
-      "ep": 7.581,
-      "sl": 7.3635,
-      "tp": 8.0595,
-      "qty": 1.3,
-      "tin": "2026-12-28 16:00"
+  "posiciones": {},
+  "historial": [
+    {
+      "Activo": "LINKUSDT",
+      "Dir": "LONG",
+      "Entrada": "2026-12-28 16:00",
+      "Salida": "2026-12-29 12:00",
+      "Motivo": "SL",
+      "PyG": -0.29,
+      "Balance": 59.71
     }
-  },
-  "historial": []
+  ]
 }
